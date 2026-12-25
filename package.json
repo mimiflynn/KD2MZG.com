@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
-    "markdown-it": "^15.0.3",
+    "markdown-it": "^15.2.0",
     "typogr": "^0.6.8"
   }
 }
